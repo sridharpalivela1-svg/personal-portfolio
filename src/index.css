@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  scroll-behavior: smooth;
+  background-color: #0a0a16;
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Theme color utilities for v4 inline styling */
+@theme {
+  --color-background: #0a0a16;
+  --color-surface: #12122a;
+  --color-primary: #6366f1;
+  --color-secondary: #10b981;
+  --color-muted: #94a3b8;
+}
+
+/* Accessibility Feature: Respect user choice to reduce animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
