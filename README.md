@@ -1,16 +1,41 @@
-# React + Vite
+# Modern Animated Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A highly responsive, production-optimized, and fluidly animated developer portfolio website built from scratch. Designed to showcase engineering projects, technical domain skillsets, and academic focuses in a clean and scannable presentation.
 
-Currently, two official plugins are available:
+## 🧑‍💻 Author
+- **Name:** Sridhar Palivela
+- **Academic Department:** Data Science - IoT (Section DS-C)
+- **Institution:** Aditya College of Engineering & Technology (ACET)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Technology Stack & Ecosystem
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Core Framework:** React.js (Component-based architecture)
+- **Build Automation & Server:** Vite (Next-generation lightning-fast frontend tooling)
+- **Styling Architecture:** Tailwind CSS v4 (Modern, utility-first engine with optimized compiler footprints)
+- **Motion & Interactions:** Framer Motion (Hardware-accelerated viewport scroll-reveals and real-time structural parallax effects)
+- **Icon Ecosystem:** Lucide React (Clean, accessible SVG icon assets)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚡ Key Engineered Features
+
+- **Responsive Breakthrough Layouts:** Meticulously configured fluid layouts mapped cleanly for seamless presentation across mobile (375px), tablet (768px), and desktop (1280px) breakpoints.
+- **Hardware-Accelerated Parallax Effects:** Implemented custom background layout depth vectors using React transform hooks that slide elegantly against scrolling speed without generating performance lags.
+- **Viewport Stagger Choreography:** Includes three separate on-scroll entrance triggers designed using Framer Motion intersection variants that animate cards and content containers precisely as they enter the user's viewport view.
+- **Accessibility Safeguard Rule:** Built-in global CSS overrides to honor user operating system preferences for `prefers-reduced-motion: reduce`, ensuring animations scale down cleanly for accessibility compliance.
+
+---
+
+## 🚀 Local Development Setup Instructions
+
+Follow these instructions to clone the repository and execute your development environment locally:
+
+### 1. Prerequisites
+Ensure you have the latest stable version of **Node.js** and **npm** installed on your system.
+
+### 2. Clone the Repository
+```bash
+git clone [https://github.com/sridharpalivela1-svg/personal-portfolio.git](https://github.com/sridharpalivela1-svg/personal-portfolio.git)
+cd personal-portfolio
